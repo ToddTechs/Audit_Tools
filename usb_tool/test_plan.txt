@@ -1,0 +1,79 @@
+======================================================================
+              🧪 USB MANAGEMENT HUB SYSTEM TEST PLAN 🧪
+======================================================================
+Follow these safe validation steps sequentially by category block.
+Always cross-verify target drive letters before confirming an action.
+
+----------------------------------------------------------------------
+📖 CATEGORY: DOCUMENTATION & ENV
+----------------------------------------------------------------------
+[ ] TEST 1: View Toolkit Help Guide & How-To's
+    • Action: Run Option 1. Browse Section 5 (Deployment). Exit back.
+    📊 Success: Menu drops you accurately back to the master hub layout.
+
+[ ] TEST 2: Install / Update Core Package Dependencies
+    • Action: Run Option 2. Choose Option 1 (Scan & Install).
+    📊 Success: Engine maps system binary vectors, isolates missing 
+        elements, and leaves the layout system verified and clean.
+
+----------------------------------------------------------------------
+🧼 CATEGORY: ERASURE & FORMATTING
+----------------------------------------------------------------------
+[ ] TEST 3: Factory Reset & Wipe USB (FAT32 Layout)
+    • Action: Run Option 3. Trigger an immediate 'Quick Wipe'.
+    📊 Success: Target clears within 5 seconds into a clean FAT32 table.
+
+[ ] TEST 4: Format USB to Advanced FS (exFAT, NTFS, ext4)
+    • Action: Run Option 4. Pick Option 1 (exFAT) with a custom name.
+    📊 Success: Partition builds. 'lsblk -f' identifies type 'exfat'.
+
+[ ] TEST 5: Securely Shred an Individual File
+    • Action: Make a dummy file 'echo "data" > /tmp/shred_me.txt'. 
+              Target that path via Option 5.
+    📊 Success: Terminal prints random passes and deletes the file.
+
+----------------------------------------------------------------------
+🔧 CATEGORY: STORAGE MANAGEMENT
+----------------------------------------------------------------------
+[ ] TEST 6: Quick Rename an Existing USB Partition
+    • Action: Run Option 6 on partition (e.g. sdb1). Enter a new name.
+    📊 Success: Change applies instantly. File trees remain intact.
+
+[ ] TEST 7: Resize/Shrink an Existing Partition
+    • Action: Run Option 7. Reduce an ext4 allocation safely down by 5G.
+    📊 Success: e2fsck passes and boundary shrink maps successfully.
+
+[ ] TEST 8: Mount / Unmount Storage Partitions Safely
+    • Action: Run Option 8, Choice 1 to link device. Run Choice 2 to detach.
+    📊 Success: Map establishes on /mnt/usb_sdX1 and drops safely on sync.
+
+----------------------------------------------------------------------
+🩺 CATEGORY: HARDWARE & IMAGE DIAGNOSTICS
+----------------------------------------------------------------------
+[ ] TEST 9: Run Health & USB Version Diagnostics
+    • Action: Run Option 9 against active USB device node.
+    📊 Success: Displays link speeds (e.g., 480/5000 Mbps) and hardware version.
+
+[ ] TEST 10: Deep Inspect an ISO Image Target
+    • Action: Run Option 10 against any standard downloaded installer ISO.
+    📊 Success: Prints architecture constraints and structural properties.
+
+----------------------------------------------------------------------
+💿 CATEGORY: DEPLOYMENT & SNAPSHOTS
+----------------------------------------------------------------------
+[ ] TEST 11: Flash Bootable ISO Image to USB
+    • Action: Run Option 11. Pass target image path. Type 'FLASH'.
+    📊 Success: Drive structure mirrors the application image layout blocks.
+
+[ ] TEST 12: Install Multi-ISO Multiboot Environment (Ventoy)
+    • Action: Run Option 12. Complete installation on device letter.
+    📊 Success: Ventoy initializes cleanly. Acceptable drag-and-drop storage activates.
+
+[ ] TEST 13: Create Public / Encrypted Vault Split Drive
+    • Action: Run Option 13. Create double boundaries with passphrase.
+    📊 Success: Generates standard Public half and encrypted locked Vault block.
+
+[ ] TEST 14: Backup / Restore Full USB Images
+    • Action: Run Option 14, Choice 1 to export image archive to /tmp/backup.img.gz
+    📊 Success: Clones drive. Choice 2 successfully maps data blocks back to device.
+======================================================================
